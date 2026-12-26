@@ -12,7 +12,7 @@ const {
 
 const verifyToken = require("../middlewares/verifyToken");
 const authorizeRoles = require("../middlewares/authorizeRoles");
-const checkHostelScope = require("../middlewares/CheckHostelScope");
+const checkHostelScope = require("../middlewares/checkHostelScope");
 
 // Is file ki saari routes login required hain
 router.use(verifyToken);

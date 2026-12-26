@@ -10,7 +10,7 @@ const {
 
 const verifyToken = require("../middlewares/verifyToken");
 const authorizeRoles = require("../middlewares/authorizeRoles");
-const checkHostelScope = require("../middlewares/CheckHostelScope");
+const checkHostelScope = require("../middlewares/checkHostelScope");
 
 // Is route file ki SAARI APIs par yeh 3 security gates ek saath lag rahe hain:
 // 1. Login check (verifyToken)

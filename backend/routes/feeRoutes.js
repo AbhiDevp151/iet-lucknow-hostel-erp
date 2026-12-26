@@ -11,7 +11,7 @@ const {
 
 const verifyToken = require("../middlewares/verifyToken");
 const authorizeRoles = require("../middlewares/authorizeRoles");
-const checkHostelScope = require("../middlewares/CheckHostelScope");
+const checkHostelScope = require("../middlewares/checkHostelScope");
 const upload = require("../middlewares/upload");
 
 router.use(verifyToken);
