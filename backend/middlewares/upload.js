@@ -1,8 +1,12 @@
 const multer = require("multer");
 const path = require("path");
 const fs = require("fs");
+const os = require("os");
 
-const uploadDir = path.join(__dirname, "../uploads/receipts");
+const uploadDir = process.env.VERCEL
+  ? path.join(os.tmpdir(), "uploads", "receipts")
+  : path.join(__dirname, "../uploads/receipts");
+
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir, { recursive: true });
 }
@@ -27,7 +31,7 @@ const fileFilter = (req, file, cb) => {
 const upload = multer({
   storage,
   fileFilter,
-  limits: { fileSize: 5 * 1024 * 1024 }, // 5 MB max
+  limits: { fileSize: 5 * 1024 * 1024 },
 });
 
 module.exports = upload;
