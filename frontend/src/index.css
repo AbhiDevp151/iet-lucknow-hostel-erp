@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* Tailwind v4 class-based dark mode enable kar rahe hain (.dark class on <html>) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Light Theme: Warm Ivory + Obsidian Ink + Champagne Gold */
+  --bg-primary: #faf9f6;
+  --bg-card: rgba(255, 255, 255, 0.85);
+  --text-primary: #0f172a;
+  --text-muted: #64748b;
+  --accent-gold: #b88e2f;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+}
+
+.dark {
+  /* Dark Theme: Deep Obsidian + Soft Cream + Brushed Gold */
+  --bg-primary: #090d16;
+  --bg-card: rgba(15, 23, 42, 0.72);
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+  --accent-gold: #d4af37;
+  --border-subtle: rgba(212, 175, 55, 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    "Plus Jakarta Sans",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+  overflow-x: hidden;
+}
+
+/* Luxury serif utility class for headings */
+.font-luxury {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Glassmorphism luxury card */
+.luxury-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-subtle);
+}
+
+/* Ambient gold radial glow background */
+.luxury-bg-mesh {
+  background-image:
+    radial-gradient(at 15% 15%, rgba(212, 175, 55, 0.12) 0px, transparent 50%),
+    radial-gradient(at 85% 20%, rgba(56, 189, 248, 0.08) 0px, transparent 45%),
+    radial-gradient(at 50% 90%, rgba(212, 175, 55, 0.07) 0px, transparent 55%);
+}
+
+/* Subtle float animation */
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+/* Sleek custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 142, 47, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 142, 47, 0.75);
+}
