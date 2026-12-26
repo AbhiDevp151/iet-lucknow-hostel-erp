@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 "# IET_Hostel_ERP_PORTAL" 
+=======
+"# IET_Hostel_ERP_PORTAL"
+
+>>>>>>> 277a41d (update README)
 # 🏨 IET Lucknow — Multi-Hostel ERP & Complaint Portal
 
 A full-stack **MERN (MongoDB, Express.js, React.js, Node.js)** Hostel Management & Help Desk system designed to digitize daily operations across campus hostels (such as Gargi and Apala). Built with **Role-Based Access Control (RBAC)** for Students, Wardens/Matrons, and Super Admins (Chief Warden).
@@ -8,6 +13,10 @@ A full-stack **MERN (MongoDB, Express.js, React.js, Node.js)** Hostel Management
 ---
 
 ## 💡 Idea & Problem Statement
+<<<<<<< HEAD
+=======
+
+>>>>>>> 277a41d (update README)
 Traditional hostel operations rely on paper registers for attendance, manual fee receipt verification, printed mess menus, and unorganized complaint tracking. This project centralizes everything into one role-scoped web portal where students, hostel wardens, and institute-level administrators work in sync.
 
 ---
@@ -15,6 +24,10 @@ Traditional hostel operations rely on paper registers for attendance, manual fee
 ## ✨ Key Features
 
 ### 👨‍🎓 Student Portal
+<<<<<<< HEAD
+=======
+
+>>>>>>> 277a41d (update README)
 - **Dashboard Overview:** Quick view of profile details, hostel assignment, attendance summary, and recent activity.
 - **Help Desk & Complaints:** Raise categorized complaints (Electrical, Plumbing, Carpentry, Cleaning, Wi-Fi, Mess, etc.) with priority levels, room numbers, descriptions, and ticket tracking.
 - **Fee Management:** Submit semester fee details along with payment receipt uploads (`Multer` + `FormData`) and track verification status (`pending` → `submitted` → `verified`/`rejected`).
@@ -22,17 +35,29 @@ Traditional hostel operations rely on paper registers for attendance, manual fee
 - **Attendance & Leaves:** View personal attendance calendar and submit leave/gate pass requests.
 
 ### 🧑‍🏫 Warden / Matron & Chief Warden (Super Admin)
+<<<<<<< HEAD
+=======
+
+>>>>>>> 277a41d (update README)
 - **Role-Based Scoping (`CheckHostelScope`):** Wardens only see and manage records for their assigned hostel, while Super Admins have institute-wide visibility.
 - **Complaint Resolution:** Filter hostel complaints, assign maintenance staff, update status, and add resolution notes with timestamps.
 - **Fee Verification:** Review submitted student receipts and approve or reject payments with remarks.
 - **Notices & Operations:** Publish notices, manage daily attendance, and oversee hostel records.
 
 ### 🎨 UI/UX
+<<<<<<< HEAD
+=======
+
+>>>>>>> 277a41d (update README)
 - Responsive **Tailwind CSS** dark-mode interface with **dark/light theme toggle** and clean role-specific sidebars.
 
 ---
 
 ## 🛠️ Tech Stack
+<<<<<<< HEAD
+=======
+
+>>>>>>> 277a41d (update README)
 - **Frontend:** React.js (Vite), Tailwind CSS, Axios, React Router, Context API
 - **Backend:** Node.js, Express.js, JWT Authentication, Role-Based Middleware
 - **Database:** MongoDB & Mongoose ODM
@@ -62,3 +87,7 @@ Hostel-erp/
 │   │   └── App.jsx
 │   └── package.json
 └── README.md
+<<<<<<< HEAD
+=======
+```
+>>>>>>> 277a41d (update README)
